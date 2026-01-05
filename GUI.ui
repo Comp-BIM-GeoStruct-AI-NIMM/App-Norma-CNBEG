@@ -461,7 +461,7 @@
         <rect>
          <x>10</x>
          <y>110</y>
-         <width>181</width>
+         <width>221</width>
          <height>16</height>
         </rect>
        </property>
@@ -482,15 +482,47 @@
         <rect>
          <x>250</x>
          <y>100</y>
-         <width>42</width>
-         <height>22</height>
+         <width>71</width>
+         <height>31</height>
         </rect>
        </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="font">
+        <font>
+         <kerning>true</kerning>
+        </font>
+       </property>
+       <property name="locale">
+        <locale language="English" country="UnitedStates"/>
+       </property>
+       <property name="wrapping">
+        <bool>false</bool>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+       <property name="readOnly">
+        <bool>false</bool>
+       </property>
+       <property name="suffix">
+        <string/>
+       </property>
+       <property name="prefix">
+        <string/>
+       </property>
        <property name="minimum">
-        <number>3</number>
+        <number>1</number>
        </property>
        <property name="maximum">
-        <number>30</number>
+        <number>50</number>
+       </property>
+       <property name="singleStep">
+        <number>1</number>
        </property>
       </widget>
      </widget>

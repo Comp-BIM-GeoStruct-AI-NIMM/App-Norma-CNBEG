@@ -1,3 +1,40 @@
+# === Python ===
+# Ignora carpetas de caché y archivos compilados
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+
+# === Entornos Virtuales ===
+# Ignora la carpeta venv para que no se suban gigas de librerías
+venv/
+env/
+.venv/
+
+# === PyInstaller (Compilación) ===
+# Ignora los archivos que se crean al generar el .exe
+build/
+dist/
+*.spec
+
+# === Documentación y Temporales de Quarto ===
+# Ignora los archivos generados por el README en HTML
+README_files/
+README.html
+
+# === Archivos Comprimidos y Pesados ===
+# Evita subir respaldos manuales al repositorio
+*.rar
+*.zip
+*.7z
+
+# === Sistema Operativo y Editores ===
+# Archivos basura de Windows y configuraciones de editores
+.DS_Store
+Thumbs.db
 .vscode/
+.idea/
+
+# === Archivos de Datos Temporales ===
+# Ignora archivos temporales que crea Excel al estar abierto
+~$*.xlsx
